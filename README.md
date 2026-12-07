@@ -27,6 +27,8 @@ Arquitecto y desarrollador principal de la plataforma interna de Corporación de
 ### 🏭 Monitoreo de planta en tiempo real con PLCs Siemens
 Un worker lee las RPM de las máquinas de impresión industrial desde los PLCs Siemens y las guarda en la base de datos. Con SignalR, la plataforma muestra un **semáforo en vivo** del estado de cada máquina.
 
+👉 Reimplementé esta arquitectura en código abierto, con datos simulados: **[realtime-machine-monitor](https://github.com/joellopezp/realtime-machine-monitor)** (.NET 8 · SignalR · S7 · Docker).
+
 ### 📦 WMS para operador logístico
 Participé en la construcción de un sistema de gestión de almacenes (WMS) para Loginet, desarrollado desde CIPSA.
 
