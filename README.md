@@ -42,6 +42,8 @@ Participé en la construcción de un sistema de gestión de almacenes (WMS) para
 - Lidero *Champion DeployGo*, un equipo de 22 Dev y Quality Engineers enfocado en microservicios Java, que automatiza despliegues con **GitHub Actions** y trabaja en mejorar la **Deployment Frequency** (métricas DORA)
 - Acompañé migraciones de microservicios de Spring Boot a Quarkus
 
+👉 Demo en código abierto, con datos ficticios, de cómo diseño un microservicio bancario: **[quarkus-bank-transfers](https://github.com/joellopezp/quarkus-bank-transfers)** (Quarkus 3.40 · hexagonal · CQRS · Outbox a Kafka · Microsoft Entra ID · GraalVM nativo).
+
 ---
 
 ## 🧰 Stack
